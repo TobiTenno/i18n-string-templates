@@ -1,3 +1,10 @@
+## [2.0.11](https://github.com/TobiTenno/i18n-string-templates/compare/v2.0.10...v2.0.11) (2026-12-05)
+
+
+### Bug Fixes
+
+* **sec:** bump cross-spawn from 7.0.6 to 7.1.2 ([#435](https://github.com/TobiTenno/i18n-string-templates/issues/435)) ([23b7659](https://github.com/TobiTenno/i18n-string-templates/commit/23b7659b60c50c690682e631797e013a773733dc))
+
 ## [2.0.10](https://github.com/TobiTenno/i18n-string-templates/compare/v2.0.9...v2.0.10) (2026-10-25)
 
 
